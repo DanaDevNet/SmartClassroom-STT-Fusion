@@ -1,0 +1,20 @@
+# Requirements for Real-time Speech-to-Text
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+numpy>=1.21.0
+soundfile>=0.12.1
+
+# New dependencies for real-time functionality
+sounddevice>=0.4.6  # For microphone input
+queue-lib>=0.1.0    # For audio queue management
+
+# Optional but recommended
+librosa>=0.10.0     # Additional audio processing
+scipy>=1.9.0        # Signal processing utilities
+
+# GUI dependencies (tkinter comes with Python)
+# Note: tkinter is included with Python installations
+
+# For better performance (optional)
+# torch-audio>=2.0.0  # Uncomment if you want additional audio features
